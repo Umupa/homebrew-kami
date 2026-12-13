@@ -1,9 +1,9 @@
 cask "kami" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.3.1"
-  sha256 arm:   "e41b5a69f64901f6f635577170058b1a0ea4c03a685efdedaa34e3a4aa94d2ea",
-         intel: "d1fd2e0e3fcd1dfac2189852b07fdbcdb3aecf2e1d39b47247186429224deb15"
+  version "0.4.0"
+  sha256 arm:   "fe6605b7f7a7d063bb2be30a21c2a545e4303e47251fc01c7c41a7012e065dda",
+         intel: "72c7c8a5b76c639b9b6dd2c99b82f5a1afd3b60d802858691e9b0470cb93a346"
 
   url "https://github.com/Umupa/Kami/releases/download/v#{version}/Kami.#{version}.#{arch}.dmg"
   name "Kami"
@@ -17,6 +17,10 @@ cask "kami" do
 
   auto_updates true
   depends_on macos: :sequoia
+
+  preflight do
+    odie "Kami 需要 macOS 15.2 或更新版本" if MacOS.version == :sequoia && MacOS.full_version < "15.2"
+  end
 
   app "Kami.app"
 
