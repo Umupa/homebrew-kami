@@ -1,9 +1,9 @@
 cask "kami" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.4.1"
-  sha256 arm:   "8cd0ea0ec0c7160a8713036f81b3f8f2bf254cecc434ff65191bc09d356f1e7b",
-         intel: "73732b4446c91bf4a083841dc7a10ad4154d22ed9a936172e07497ab7dbe0c4d"
+  version "0.4.2"
+  sha256 arm:   "9b5f57d9548940f373fc6eeca61c88cc25ff7d6dc9e92d4236eb87601cb38135",
+         intel: "e9ba3b0623e2f6f1ded995bc9ba232971b7b3f4995450ca27d629ad7da87edd7"
 
   url "https://github.com/Umupa/Kami/releases/download/v#{version}/Kami.#{version}.#{arch}.dmg"
   name "Kami"
