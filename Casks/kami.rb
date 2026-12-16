@@ -1,11 +1,11 @@
 cask "kami" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.4.2"
-  sha256 arm:   "9b5f57d9548940f373fc6eeca61c88cc25ff7d6dc9e92d4236eb87601cb38135",
-         intel: "e9ba3b0623e2f6f1ded995bc9ba232971b7b3f4995450ca27d629ad7da87edd7"
+  version "0.4.3"
+  sha256 arm:   "b727d647da206b53d7bae72012e059bd6e4fb3fd05bc9a461169cea06e83483d",
+         intel: "a7c5b0460b675a546432c05170e16aeaf169f2f486a075447947ac2f7ee3561b"
 
-  url "https://github.com/Umupa/Kami/releases/download/v#{version}/Kami.#{version}.#{arch}.dmg"
+  url "https://github.com/Umupa/Kami/releases/download/v#{version}/kami-#{version}-#{arch}.dmg"
   name "Kami"
   desc "常驻菜单栏的桌面 AI 工具箱"
   homepage "https://github.com/Umupa/Kami"
